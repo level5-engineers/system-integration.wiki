@@ -35,7 +35,7 @@ We will develop, test, integrate, and deliver ROS nodes to implement the core fu
 
 #### Milestones
 - waypoint updater preliminary node
-- drive-by-wire controller class
+- twist controller class
 - drive-by-wire controller node
 - traffic light detection node
 - waypoint updater enhanced node
