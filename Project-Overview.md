@@ -52,15 +52,22 @@ We will develop, test, integrate, and deliver ROS nodes to implement the core fu
 
 #### Action items
 
-- Confirm in your classroom the Oct 23rd due date. We all need to be on the same deadline.
-- Visit our Slack channel frequently.
-- Create a branch from our team repository.
-- Familiarize yourself with git operations, ROS nodes, and the Carla system architecture presented in class.
-- Be certain your email alias matches that in Udacity. The project README will contain the names and Udacity account emails of all team members.
-- Consider the following approaches for task assignment:
- - silo: team member volunteers to develop one module and review others
- - collaborative: everyone develops modules together sequentially
- - competition: each writes all modules, best is selected by review
+1. Confirm in your classroom the Oct 23rd due date. We all need to be on the same deadline.
+2. Visit our Slack channel frequently.
+3. Create a branch from our team repository.
+4. Familiarize yourself with git operations, ROS nodes, and the Carla system architecture presented in class.
+5. Be certain your email alias matches that in Udacity. The project README will contain the names and Udacity account emails of all team members.
+6. Consider the following approaches for task assignment:
+- **silo:** team member volunteers to develop one module and review others
+- **collaborative:** everyone develops modules together sequentially
+- **competition:** each writes all modules, best is selected by review
+
+<br>
+
+#### Time overlap matrix
+The following chart lists the team members' time zones with respect to UTC.
+
+![preliminary schedule](https://raw.githubusercontent.com/level5-engineers/assets/master/images/Timezones.PNG)
 
 <br>
 
@@ -70,4 +77,4 @@ The team logo integrates multiple concepts: advancing autonomy to level 5, a pav
 
 <br>
 
-*Posted by James: 20170906.2130*
+*Posted by James: 20170906.2200*
