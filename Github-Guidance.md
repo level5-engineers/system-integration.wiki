@@ -1,4 +1,4 @@
-### A variety of Github guidance from video overviews to help reference
+#### A variety of Github guidance from video overviews to help reference
 
 https://help.github.com/articles/about-collaborative-development-models/
 
