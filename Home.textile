@@ -6,7 +6,6 @@
 
 *Development Guide*
 [[Team's TODO list]]
-[[Git workflow]]
 [[Shared Repository Model]]
 [[Code Style]]
 
