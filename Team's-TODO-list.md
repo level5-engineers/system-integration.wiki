@@ -9,3 +9,5 @@
 4. Waypoint Updater (Full): We will use /traffic_waypoint to change the waypoint target velocities before publishing to /final_waypoints. Our car should stop at red traffic lights and continue moving when they are green. If the light is yellow, check distance to "stop line" and with current velocity determine if it makes sense to stop or continue through the intersection.
 
 We need to break these major items into smaller tasks.
+
+See also the repository [Projects tab](https://github.com/level5-engineers/system-integration/projects) and current issues and milestones.
