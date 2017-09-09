@@ -1,0 +1,1 @@
+We might want to integrate [Travis CI](https://travis-ci.org/) with our project for running tests on every commit.
