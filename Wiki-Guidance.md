@@ -1,3 +1,5 @@
 https://guides.github.com/features/wikis/
 
-This wiki contains images sourced from the assets repository.
+https://help.github.com/articles/adding-images-to-wikis/
+
+This team wiki contains images sourced from the level5-engineers/**assets** repository.
