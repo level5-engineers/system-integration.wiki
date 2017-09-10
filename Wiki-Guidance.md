@@ -1,0 +1,1 @@
+This wiki contains images sourced from the assets repository.
