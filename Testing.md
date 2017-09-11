@@ -1,4 +1,12 @@
-We might want to integrate [Travis CI](https://travis-ci.org/) with our project for running tests on every commit.
+We might want to integrate a free continuous integration tool with our project for running tests on every commit.
+
+[Circle CI](https://circleci.com)
+
+[Travis CI](https://travis-ci.org/) 
+
+https://github.com/marketplace/circleci
+
+https://github.com/marketplace/travis-ci
 
 https://en.wikipedia.org/wiki/Travis_CI
 
