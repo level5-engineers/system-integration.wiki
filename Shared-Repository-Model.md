@@ -44,3 +44,11 @@ This will update the screen to indicate that you are now back on the team reposi
 8. You are ready to push the green "Create pull request" button!
 
 <kbd><img src="https://raw.githubusercontent.com/level5-engineers/assets/master/images/PullRequestCreate.PNG" alt="Create pull request" width="800"/></kbd>
+
+#### Reviewing a pull request
+
+Todo: describe the process of review, test, discussion, potential approval
+
+#### Merging a pull request
+
+Todo: describe the post-approval task of merging with Master branch and the consequences
