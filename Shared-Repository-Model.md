@@ -13,7 +13,7 @@ Checkout a branch...
 Work on your code, then...
 
     $ git add [files]
-    $ git commit
+    $ git commit -m "Updates to add some new features"
 
 or
 
@@ -21,9 +21,9 @@ or
 
 and add a commit message. That commit is now in your local repository.
 
-To push it to the team repository, run
+To push it to the team repository (into your own branch), run
 
-    $ git push origin my-branch-name
+    $ git push
 
 #### Pull requests
 We have a protected master, so a pull request is necessary to begin the process toward merging code.
