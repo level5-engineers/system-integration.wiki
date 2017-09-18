@@ -5,7 +5,7 @@
 [[Github Guidance]]
 
 *Development Guide*
-[[Team's TODO list]]
+[[Team TODO list]]
 [[Shared Repository Model]]
 [[Code Style]]
 [[Testing]]
