@@ -38,5 +38,3 @@ https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/
 
 ### Additional references
 https://carnd.slack.com/archives/C6NVDVAQ3/p1505631493000037
-
-https://medium.com/@anthony_sarkis/self-driving-cars-implementing-real-time-traffic-light-detection-and-classification-in-2017-7d9ae8df1c58
