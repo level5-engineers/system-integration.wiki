@@ -28,6 +28,8 @@ Test set:
 *  the simulator only changes the state of the traffic light, which is coming up next (all the other traffic lights stay in status Red)
 
 ## Reference works
+### Self-Driving Cars: Implementing Real-Time Traffic Light Detection and Classification in 2017
+https://medium.com/@anthony_sarkis/self-driving-cars-implementing-real-time-traffic-light-detection-and-classification-in-2017-7d9ae8df1c58
 ### Recognizing Traffic Lights With Deep Learning
 https://medium.freecodecamp.org/recognizing-traffic-lights-with-deep-learning-23dae23287cc
 https://github.com/davidbrai/deep-learning-traffic-lights
