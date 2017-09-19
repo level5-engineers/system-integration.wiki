@@ -26,3 +26,5 @@ Test set:
 ## Reference works
 ### Recognizing Traffic Lights With Deep Learning
 https://medium.freecodecamp.org/recognizing-traffic-lights-with-deep-learning-23dae23287cc
+### Traffic Light Mapping and Detection paper by Google
+https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/37259.pdf
