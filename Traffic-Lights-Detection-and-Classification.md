@@ -22,3 +22,7 @@ Test set:
 *  Median traffic light width: 8.5 pixels
 *  4 labels (red, yellow, green, off)
 *  2088 lights are partially occluded
+
+## Reference works
+### Recognizing Traffic Lights With Deep Learning
+https://medium.freecodecamp.org/recognizing-traffic-lights-with-deep-learning-23dae23287cc
