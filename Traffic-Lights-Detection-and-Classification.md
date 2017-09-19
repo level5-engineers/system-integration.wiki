@@ -23,6 +23,9 @@ Test set:
 *  4 labels (red, yellow, green, off)
 *  2088 lights are partially occluded
 
+## Project remarks  
+*  the simulator only changes the state of the traffic light, which is coming up next (all the other traffic lights stay in status Red)
+
 ## Reference works
 ### Recognizing Traffic Lights With Deep Learning
 https://medium.freecodecamp.org/recognizing-traffic-lights-with-deep-learning-23dae23287cc
