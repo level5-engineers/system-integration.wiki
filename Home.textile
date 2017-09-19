@@ -15,3 +15,6 @@
 [[Labels]]
 [[Commit Messages]]
 [[References]]
+
+*Project*
+[[Traffic lights detection and classification]]
