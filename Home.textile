@@ -9,6 +9,7 @@
 [[Shared Repository Model]]
 [[Code Style]]
 [[Testing]]
+[[Traffic Light Detection]]
 
 *Meta*
 [[Wiki Guidance]]
