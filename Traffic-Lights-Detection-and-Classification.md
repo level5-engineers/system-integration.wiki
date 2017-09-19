@@ -33,3 +33,8 @@ https://medium.freecodecamp.org/recognizing-traffic-lights-with-deep-learning-23
 https://github.com/davidbrai/deep-learning-traffic-lights
 ### Traffic Light Mapping and Detection paper by Google
 https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/37259.pdf
+
+### Additional references
+https://carnd.slack.com/archives/C6NVDVAQ3/p1505631493000037
+
+https://medium.com/@anthony_sarkis/self-driving-cars-implementing-real-time-traffic-light-detection-and-classification-in-2017-7d9ae8df1c58
