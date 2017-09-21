@@ -49,8 +49,44 @@ This will update the screen to indicate that you are now back on the team reposi
 
 We all have the power to approve and merge a pull request created by other members (but not your own). Before you approve a pull request, be sure to examine the changes. If they are minor and make sense, then go ahead and approve. If something does not make sense, create a comment and describe the concern to open some discussion. If the changes are not minor, ideally, you should pull down the branch and test it. If the test results are good, then approve, otherwise, describe what happened in comment.
 
-Note: If a pull request cannot be merged automatically, a manual process is required. See: https://help.github.com/articles/resolving-a-merge-conflict-on-github/
-
-#### Merging a pull request
+#### Merging a pull request automatically
 
 After approving a pull request, you have a choice of merging the changes with the `master` branch. You can also leave this task to the pull request owner or another team member. When a pull request is merged, everyone who branches from the master thereafter will have the new changes.
+
+#### Merging a pull request manually
+
+Note: If a pull request cannot be merged automatically, a manual process is required. See: https://help.github.com/articles/resolving-a-merge-conflict-on-github/
+
+Example:
+
+Command line steps to resolve merge conflict:
+GitHub Desktop created a local copy branch called pr/10
+
+Switch to a new branch called udacity-master
+`git checkout -b udacity-master master`
+
+Merge from upstream Udacity master
+`git pull https://github.com/udacity/CarND-Capstone.git master`
+Auto-merging ros/src/styx/server.py
+CONFLICT (content): Merge conflict in ros/src/styx/server.py
+Automatic merge failed; fix conflicts and then commit the result.
+
+At this point, edit the identified conflict file(s) and fix conflicts.
+
+Check status to indicate the changes to be committed and the unmerged paths
+`git status`
+
+Add file(s) to mark resolution
+`git add <path/file>`
+
+Conclude the merge
+`git commit -m "Resolve conflicts"`
+
+Checkout the team master
+`git checkout master`
+
+Merge the udacity-master branch into team master
+`git merge --no-ff udacity-master`
+
+Push the local copy back up to GitHub
+I pushed using a button in GitHub Desktop 
