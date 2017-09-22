@@ -28,6 +28,9 @@ Test set:
 *  the simulator only changes the state of the traffic light, which is coming up next (all the other traffic lights stay in status Red)
 
 ## Reference works
+### Google TF Object Detection API  
+https://github.com/tensorflow/models/tree/master/research/object_detection  
+
 ### Building a Real-Time Object Recognition App with Tensorflow and OpenCV  
 https://medium.com/towards-data-science/building-a-real-time-object-recognition-app-with-tensorflow-and-opencv-b7a2b4ebdc32  
 
