@@ -28,13 +28,18 @@ Test set:
 *  the simulator only changes the state of the traffic light, which is coming up next (all the other traffic lights stay in status Red)
 
 ## Reference works
+### Building a Real-Time Object Recognition App with Tensorflow and OpenCV  
+https://medium.com/towards-data-science/building-a-real-time-object-recognition-app-with-tensorflow-and-opencv-b7a2b4ebdc32  
+
 ### Self-Driving Cars: Implementing Real-Time Traffic Light Detection and Classification in 2017
-https://medium.com/@anthony_sarkis/self-driving-cars-implementing-real-time-traffic-light-detection-and-classification-in-2017-7d9ae8df1c58
+https://medium.com/@anthony_sarkis/self-driving-cars-implementing-real-time-traffic-light-detection-and-classification-in-2017-7d9ae8df1c58  
+
 ### Recognizing Traffic Lights With Deep Learning
 https://medium.freecodecamp.org/recognizing-traffic-lights-with-deep-learning-23dae23287cc
-https://github.com/davidbrai/deep-learning-traffic-lights
+https://github.com/davidbrai/deep-learning-traffic-lights  
+
 ### Traffic Light Mapping and Detection paper by Google
-https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/37259.pdf
+https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/37259.pdf  
 
 ### Additional references
-https://carnd.slack.com/archives/C6NVDVAQ3/p1505631493000037
+https://carnd.slack.com/archives/C6NVDVAQ3/p1505631493000037  
