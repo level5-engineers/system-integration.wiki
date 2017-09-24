@@ -14,3 +14,5 @@ Note in Slack from: Faraz Khan [12 days ago] <br>
 https://www.google.com/patents/US20060001314 also makes reference to deadband: "the brake pedal further comprises a connector for connecting the brake pedal to the friction brake system, the connector defines the deadband range wherein brake pedal displacement is not transmitted to the friction brake system, and a second range outside the deadband range wherein brake pedal displacement is transmitted to the friction brake system."
 
 See also: https://en.wikipedia.org/wiki/Deadband
+
+https://engineering.stackexchange.com/questions/6576/what-do-you-call-the-difference-between-the-on-and-off-temperatures-in-a-simple
