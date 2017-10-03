@@ -12,8 +12,7 @@ Checkout a branch...
 
 Work on your code, then...
 
-    $ git add [files]
-or  $ git add .
+    $ git add [files]      or: $ git add . 
     $ git commit -m "Updates to add some new features"
 
 or
