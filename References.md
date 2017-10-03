@@ -1,3 +1,7 @@
+#### Pure Pursuit Algorithm
+
+http://ri.cmu.edu/pub_files/pub3/coulter_r_craig_1992_1/coulter_r_craig_1992_1.pdf
+
 #### Quaternions
 
 https://web.archive.org/web/20120417090529/http://www.itu.dk/people/erikdam/DOWNLOAD/98-5.pdf
