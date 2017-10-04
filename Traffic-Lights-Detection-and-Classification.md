@@ -46,3 +46,4 @@ https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/
 
 ### Additional references
 https://carnd.slack.com/archives/C6NVDVAQ3/p1505631493000037  
+https://www.youtube.com/watch?v=ZPzHfzaCYDQ
