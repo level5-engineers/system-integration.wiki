@@ -11,8 +11,7 @@ Above is the behavior of no braking and no throttle, coasting from 10 meters per
 ---
 ##### Torque Braking Mode
 
-OK, so what happens when we brake with full force in torque mode? It appears that we can stop in less than three seconds with a braking distance of 13.9 meters. However, due to randomization in the simulator, the same experiment can yield a 
-measure of 6 seconds over 26.0 meters.
+OK, so what happens when we brake with full force in torque mode? It appears that we can stop in less than three seconds with a braking distance of 13.9 meters. This is an acceleration of -3.3333 m/s<sup>2</sup>. However, due to randomization in the simulator, the same experiment can yield a measure of 6 seconds over 26.0 meters.
 
 ![Maximum torque braking](https://raw.githubusercontent.com/level5-engineers/assets/master/images/braking/Brake-torque3412.PNG)
 
