@@ -1,3 +1,13 @@
+#### Velocity Targets (Stepped vs Binary)
+
+The drive-by-wire node adjusts throttle and brakes according to the velocity targets published by the waypoint follower (which is informed by the waypoint updater node). If the list of waypoints contains a series of descending velocity targets, the PID velocity controller (in the twist controller component of DBW) will attempt to match the target velocity. In the chart below, we transition from 11 mps to 0 mps through a series of decreasing velocities across a plurality of waypoints. The red line represents the target velocity, blue is actual velocity. Green is braking on a scale from 0 to 1. The x-axis is the number of frames at 50 FPS (frames per second).
+
+![Stepped Velocity Targets](https://raw.githubusercontent.com/level5-engineers/assets/master/images/braking/SteppedBraking-with-PID-Velocity.PNG)
+
+An alternative "binary" approach to velocity targets sets waypoint velocities to zero. When this configuration is encountered, the PID velocity controller provides maximum braking. In the chart below, we again transition from 11 mps to 0 mps. Note the sustained maximum braking and a shorter frame count to stop.
+
+![Binary Velocity Targets](https://raw.githubusercontent.com/level5-engineers/assets/master/images/braking/RapidBraking-with-PID-Velocity.PNG)
+
 #### Simulator Braking
 
 Below, we investigate the torque and percent modes of braking in the simulator in preparation for drive-by-wire. First, let's take a look at what happens when we do not apply any braking whatsoever and let air-resistance and tire friction naturally slow the vehicle.
