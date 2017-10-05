@@ -1,6 +1,6 @@
 #### Implementation
 
-Waypoint updater publishes a queue of `n` waypoints ahead of the vehicle position, each with a target velocity. For the simulator, `n=100` should be sufficient. For the site (the real-world test track), we'll need `n=20`. We dequeue traversed waypoints and enqueue new points, preserving and reusing those in the middle. When a light-state changes, the entire queue may need updating. The vehicle should stop at the final base waypoint.
+Waypoint updater publishes a queue of `n` waypoints ahead of the vehicle position, each with a target velocity. For the simulator, `n=100` should be sufficient. For the site (the real-world test track), we'll need `n=20`. We dequeue traversed waypoints and enqueue new points, preserving and reusing those in the middle. When a light-state changes, the entire queue may need updating. The vehicle should stop at the final base waypoint (the default provided by the waypoint loader).
 
 Initialization of queue:
 
@@ -10,8 +10,8 @@ Initialization of queue:
 
 Operation cycle at a frequency of 2 Hz:
 
-- Manage waypoint queue. Dequeue waypoints with coordinates "behind" the current vehicle position. (If queue is empty, enqueue from base waypoint list starting from `last`.)
-- Update velocity. If red/yellow light NOT within range (4 m for site, 62 m for simulator), set waypoint velocity to defaults (10 km/h for site, 40 km/h for simulator). If red/yellow within range, update each waypoint velocity so that the vehicle comes to a halt at the stop-line waypoint. Decrease velocity at a constant rate of -1.0 m/s<sup>2</sup>. Velocity beyond the stop line should be set to zero.
+- Manage waypoint queue. Dequeue consumed waypoints with coordinates "behind" the current vehicle position. Enqueue waypoints from base list starting from `last` until queue is restored to `n` in length. (Unless final is encountered).
+- Update velocity. If red/yellow light NOT within range (4 m for site, 62 m for simulator), set waypoint velocity to defaults (10 km/h for site, 40 km/h for simulator) given in base list. If red/yellow within range, update each waypoint velocity so that the vehicle comes to a halt at the stop-line waypoint. Decrease velocity at a constant rate of -1.0 m/s<sup>2</sup>. Velocity beyond the stop line should be set to zero.
 
 ---
 #### Optimization
