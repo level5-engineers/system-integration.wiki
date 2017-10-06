@@ -2,6 +2,10 @@
 
 Create a branch in our Github master repository by clicking on the Branch button and typing a branch name.
 
+**IMPORTANT:** Check that the date/time is correct on your computer before performing local git operations. In particular, if using a VM, always check after restart. The VM appears to restore the date where it left off (perhaps a bug). This can lead to pushing commits with incorrect dates into GitHub (yet another bug).
+
+**REMINDER:** The upstream Udacity master repository uses 4 space indentation. Please be sure to set the preferences on your editor of choice to replace tabs with spaces.
+
 To clone that branch on your local machine:
 
     $ git clone -b my-branch-name https://github.com/level5-engineers/system-integration.git
