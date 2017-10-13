@@ -22,3 +22,20 @@ https://www.google.com/patents/US20060001314 also makes reference to deadband: "
 See also: https://en.wikipedia.org/wiki/Deadband
 
 https://engineering.stackexchange.com/questions/6576/what-do-you-call-the-difference-between-the-on-and-off-temperatures-in-a-simple
+
+#### Track Anomalies
+
+##### Crossing lane line after 4th traffic light
+
+https://youtu.be/rX4bHem6CUU?t=3m5s
+https://youtu.be/Znhn1LKZFEY?t=4m56s
+https://youtu.be/fQ-2ds-aInU?t=2m36s
+https://youtu.be/MRIcmdPMrag?t=3m36s
+https://youtu.be/1KDDv5UTwig?t=3m32s
+https://youtu.be/1vV-N2nhNEc?t=2m30s
+https://youtu.be/zGpoOuazvuo?t=5m51s
+https://youtu.be/e9lF-lsheNU?t=3m37s
+
+##### Valley of Death after 5th traffic light
+
+https://carnd.slack.com/archives/C6NVDVAQ3/p1506794739000078
