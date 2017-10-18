@@ -1,3 +1,14 @@
+#### 20171018 Update
+
+Waypoint updater:
+- Needs acceleration velocity target ramp up
+- Yaw of initial position decides whether to reverse the base waypoints or not
+- Determine the lookahead value from max velocity
+
+TL detection/classification:
+- Alternate approach of traffic light detection (bounding boxes)
+- Additional classifier or CV method to determine TL state
+
 #### Udacity suggests the following order
 
 1. Waypoint Updater Node (Partial): Complete a partial waypoint updater which subscribes to /base_waypoints and /current_pose and publishes to /final_waypoints.
