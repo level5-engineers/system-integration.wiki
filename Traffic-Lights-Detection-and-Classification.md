@@ -31,9 +31,9 @@ Test set:
 *  4 labels (red, yellow, green, off)
 *  2088 lights are partially occluded
 
-#### level5-engineers Traffic Lights Datasets
+### level5-engineers Traffic Lights Datasets
 Captured (from the up-facing dash-cam in the simulator
-##### Small Dataset
+#### Small Dataset
 https://www.dropbox.com/s/gp7vtdk8tjo65kc/TLdataset01.zip?dl=0
 * 775 frames at the first two traffic lights.
 * Zipped it is 252MB.
@@ -41,7 +41,7 @@ https://www.dropbox.com/s/gp7vtdk8tjo65kc/TLdataset01.zip?dl=0
 * Format: PNG for high quality
 * Notes: You'll find three folders from different sessions and within those are folders labeled red, yellow, and green. Also included is a reference frame to demonstrate what we see in the simulator versus what the dash-cam is seeing (looking up from a different perspective at the same moment). There is one partial frame from the test site to demonstrate the difference in image quality.
 
-##### Larger Dataset
+#### Larger Dataset
 https://www.dropbox.com/s/87xark39qyer8df/TLdataset02.zip?dl=0
 * 4499 images classified in 4 folders (red: 1733, yellow: 253, green: 645, unknown: 1868)
 * Zipped it is 197MB.
@@ -51,6 +51,10 @@ https://www.dropbox.com/s/87xark39qyer8df/TLdataset02.zip?dl=0
 * Includes long-range (>62m)
 * Includes unknowns (no traffic light)
 * Includes mis-predictions from training using the smaller dataset
+
+Additional dataset with 423 yellow light samples (all within 75m):
+https://www.dropbox.com/s/7ld9h9vt9ctluib/TLdataset03.zip?dl=0
+* Zipped 17MB
 
 ### Project remarks  
 *  the simulator only changes the state of the traffic light, which is coming up next (all the other traffic lights stay in status Red)
