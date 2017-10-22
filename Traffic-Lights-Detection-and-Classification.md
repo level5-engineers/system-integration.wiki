@@ -56,6 +56,12 @@ Additional dataset with 423 yellow light samples (all within 75m):
 https://www.dropbox.com/s/7ld9h9vt9ctluib/TLdataset03.zip?dl=0
 * Zipped 17MB
 
+Additional dataset
+https://www.dropbox.com/s/dboj3lt4sa3ecj4/TLdataset04.zip?dl=0
+* Zipped 26MB
+* 622 images classified in 3 folders (red: 329, yellow: 36, green: 257)
+* Includes mis-predictions from training on prior datasets
+
 ### Project remarks  
 *  the simulator only changes the state of the traffic light, which is coming up next (all the other traffic lights stay in status Red)
 
