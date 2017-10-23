@@ -22,17 +22,19 @@ The diagram below illustrates the system architecture. The autonomous vehicle co
 ![System Architecture](https://raw.githubusercontent.com/level5-engineers/assets/master/images/SystemArchitecture.png)
 Legend: the letters a-k indicate published ROS topics
 
-- a: /camera/image_raw
-- b: /current_pose
-- c: /current_velocity
-- d: /vehicle/dbw_enabled
-- e: /traffic_waypoint
-- f: /base_waypoints
-- g: /final_waypoints
-- h: /twist_cmd
-- i: /vehicle/throttle_cmd
-- j: /vehicle/brake_cmd
-- k: /vehicle/steering_cmd
+```
+  a: /camera/image_raw
+  b: /current_pose
+  c: /current_velocity
+  d: /vehicle/dbw_enabled
+  e: /traffic_waypoint
+  f: /base_waypoints
+  g: /final_waypoints
+  h: /twist_cmd
+  i: /vehicle/throttle_cmd
+  j: /vehicle/brake_cmd
+  k: /vehicle/steering_cmd
+```
 
 ### Perception
 The traffic light detection and classification node uses the TensorFlow Object Detection API to classify whole images as either `red` or `none`. The model was trained with several datasets using the transfer learning technique on the MobileNet architecure.
