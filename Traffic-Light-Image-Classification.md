@@ -33,8 +33,10 @@ In order to balance the dataset, some images (manually chosen) were augmented.
 ## Neural Network Model
 "Simple transfer learning with MobileNet model" example from TensorFlow was used to re-train our model.  
 We took a MobileNet model, pre-trained on the ImageNet images, and trained a new set of fully-connected layers with dropout, which can recognize our traffic light classes of images.   
-The model works with the image's dimension 224x224x3, the top layer receives as input a 1001-dimensional for each image. 
-![](https://raw.githubusercontent.com/level5-engineers/assets/master/images/model/MobileNet.PNG)
+The model works with the image's dimension 224x224x3, the top layer receives as input a 1001-dimensional for each image.
+<br>
+<br> 
+![MobileNet Architecture](https://raw.githubusercontent.com/level5-engineers/assets/master/images/model/MobileNet.PNG)
 
 MobileNets are neural networks constructed for the purpose of running efficiently (high FPS, low memory footprint) on mobile and embedded devices. MobileNets achieve this with 3 techniques:
 1.  Perform a depthwise convolution followed by a 1x1 convolution rather than a standard convolution. The 1x1 convolution is called a pointwise convolution if it's following a depthwise convolution. The combination of a depthwise convolution followed by a pointwise convolution is sometimes called a separable depthwise convolution.  
