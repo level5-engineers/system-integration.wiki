@@ -10,7 +10,7 @@ We have considered different approaches to solve the traffic light classificatio
 *  object (traffic light in state) detection;  
 *  object (traffic light) detection and classification using separate model.  
 
-Considering the fact, that traffic lights are always in the same state, and focusing on the creating of the light and fast model, we've chosen the direction of classifying the entire image. This approach assumes usage of the Convolutional Neural Network, which takes a whole image from the front camera as an input and predicts the traffic light state (we've decided to use Red / None prediction classes) as an output. We've used transfer learning with the MobileNet architecture, available as Tensorflow image retraining example. 
+Considering the fact that traffic lights are always in the same state, and focusing on the creation of a lightweight and fast model, we've chosen the direction of classifying the entire image. This approach uses a Convolutional Neural Network, which takes a whole image from the front camera as an input and predicts the traffic light state (we've decided to use Red / None prediction classes) as an output. We used the transfer learning technique on the MobileNet architecture with the Tensorflow Image Retraining Example (tutorial: https://goo.gl/HgmiVo, code: https://goo.gl/KdVcMi).
 
 ## Dataset  
 There are multiple datasets, available for model training:  
@@ -32,8 +32,7 @@ In order to balance the dataset, some images (manually chosen) were augmented.
   
 ## Neural Network Model
 "Simple transfer learning with MobileNet model" example from TensorFlow was used to re-train our model.  
-We took a MobileNet model, pre-trained on the ImageNet images, and trained a new set of fully-connected layers with dropout, which can recognize our traffic light classes of images.   
-The model works with the image's dimension 224x224x3, the top layer receives as input a 1001-dimensional for each image.
+We started with a MobileNet model pre-trained on the ImageNet images, and trained a new set of fully-connected layers with dropout, which can recognize our traffic light classes of images. The model works with the image dimensions 224x224x3. The top fc layer receives as input a 1001-dimension feature vector for each image.
 <br>
 <br> 
 ![MobileNet Architecture](https://raw.githubusercontent.com/level5-engineers/assets/master/images/model/MobileNet.PNG)
