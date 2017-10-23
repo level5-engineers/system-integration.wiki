@@ -37,7 +37,7 @@ Legend: the letters a-k indicate published ROS topics
 ```
 
 ### Perception
-The traffic light detection and classification node uses the TensorFlow Object Detection API to classify whole images as either `red` or `none`. The model was trained with several datasets using the transfer learning technique on the MobileNet architecture. [more...](https://github.com/level5-engineers/system-integration/wiki/Readme-preparation#additional-specifications)
+The traffic light detection and classification node uses a Convolutional Neural Network to classify whole images as either `red` or `none`. The model was trained with several datasets using the transfer learning technique on the MobileNet architecture with the Tensorflow Image Retraining Example (tutorial: https://goo.gl/HgmiVo, code: https://goo.gl/KdVcMi). [more...](https://github.com/level5-engineers/system-integration/wiki/Readme-preparation#additional-specifications)
 
 ### Planning
 The waypoint updater node publishes a queue of `n` waypoints ahead of the vehicle position, each with a target velocity. For the simulator, `n=100` is sufficient. For the site (the real-world test track), we reduce to `n=20`. We dequeue traversed waypoints and enqueue new points, preserving and reusing those in the middle. When a light-state changes, the entire queue is updated. The vehicle stops at the final base waypoint. [more...](https://github.com/level5-engineers/system-integration/wiki/Readme-preparation#additional-specifications)
