@@ -35,7 +35,7 @@ Legend: the letters a-k indicate published ROS topics
 - k: /vehicle/steering_cmd
 
 ### Perception
-The traffic light detection and classification node uses the TensorFlow Object Detection API to classify whole images as either red or none.
+The traffic light detection and classification node uses the TensorFlow Object Detection API to classify whole images as either `red` or `none`. The model was trained with several datasets using the transfer learning technique on the MobileNet architecure.
 
 ### Planning
 The waypoint updater node publishes a queue of `n` waypoints ahead of the vehicle position, each with a target velocity. For the simulator, `n=100` is sufficient. For the site (the real-world test track), we reduce to `n=20`. We dequeue traversed waypoints and enqueue new points, preserving and reusing those in the middle. When a light-state changes, the entire queue is updated. The vehicle stops at the final base waypoint.
@@ -52,6 +52,21 @@ There are three modes in which the controller operates:
 These modes are started by roslaunch. For example, to run the styx (simulator) version we run:
 
 `roslaunch launch/styx.launch`
+
+### Further reading
+
+[Traffic light image classification](https://github.com/level5-engineers/system-integration/wiki/Traffic-Light-Image-Classification)<br>
+[Waypoint updater](https://github.com/level5-engineers/system-integration/wiki/Waypoint-Updater)<br>
+[Drive-by-wire](https://github.com/level5-engineers/system-integration/wiki/Drive-By-Wire)<br>
+
+### References
+
+[MobileNets](https://arxiv.org/abs/1704.04861)<br>
+[Transfer learning](http://ruder.io/transfer-learning/index.html)<br>
+[Pure Pursuit Algorithm](http://ri.cmu.edu/pub_files/pub3/coulter_r_craig_1992_1/coulter_r_craig_1992_1.pdf)<br>
+[Quaternion mathematics](https://web.archive.org/web/20120417090529/http://www.itu.dk/people/erikdam/DOWNLOAD/98-5.pdf)<br>
+[Quaternions online visualization](http://quaternions.online/)<br>
+[PID control](https://udacity-reviews-uploads.s3.amazonaws.com/_attachments/41330/1493863065/pid_control_document.pdf)<br>
 
 ---
 
