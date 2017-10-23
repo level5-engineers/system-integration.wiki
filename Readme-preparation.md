@@ -1,22 +1,23 @@
-## Project Team
+![level5-engineers](https://avatars1.githubusercontent.com/u/31551095?v=4&s=100)
+### level5-engineers
+<b>CarND Capstone Project: System Integration</b><br>
+<em>It’s not about the pieces but how they work together.</em>
+<br>
 
-* James Dunn
+#### Team
+
+* James Dunn, lead
 * Oleg Leyzerov
 * Aman Agarwal
 * Rajesh Bhatia
 * Yousof Ebneddin
 
-## Implementation Notes
+### Objective
+Create code to drive a vehicle in both a Unity-based simulator and a real-world Lincoln MKZ around a closed-circuit test-track. This repository contains all ROS nodes to implement the core functionality of an autonomous vehicle system.
 
-### Perception
-Traffic light detection and classification node
-We use the TensorFlow Object Detection API to classify whole images as either red or none.
+### Implementation Notes
 
-### Planning
-The waypoint updater node publishes a queue of `n` waypoints ahead of the vehicle position, each with a target velocity. For the simulator, `n=100` is sufficient. For the site (the real-world test track), we reduce to `n=20`. We dequeue traversed waypoints and enqueue new points, preserving and reusing those in the middle. When a light-state changes, the entire queue is updated. The vehicle stops at the final base waypoint.
-
-### Control
-The drive-by-wire node adjusts throttle and brakes according to the velocity targets published by the waypoint follower (which is informed by the waypoint updater node). If the list of waypoints contains a series of descending velocity targets, the PID velocity controller (in the twist controller component of DBW) will attempt to match the target velocity.
+The diagram below illustrates the system architecture. The autonomous vehicle controller is composed of three major units: perception, planning, and control.
 
 ![System Architecture](https://raw.githubusercontent.com/level5-engineers/assets/master/images/SystemArchitecture.png)
 Legend: the letters a-k indicate published ROS topics
@@ -33,8 +34,16 @@ Legend: the letters a-k indicate published ROS topics
 - j: /vehicle/brake_cmd
 - k: /vehicle/steering_cmd
 
-The diagram above illustrates the system architecture as specified by Udacity. The autonomous vehicle controller is composed of three major units: perception, planning, and control.
+### Perception
+The traffic light detection and classification node uses the TensorFlow Object Detection API to classify whole images as either red or none.
 
+### Planning
+The waypoint updater node publishes a queue of `n` waypoints ahead of the vehicle position, each with a target velocity. For the simulator, `n=100` is sufficient. For the site (the real-world test track), we reduce to `n=20`. We dequeue traversed waypoints and enqueue new points, preserving and reusing those in the middle. When a light-state changes, the entire queue is updated. The vehicle stops at the final base waypoint.
+
+### Control
+The drive-by-wire node adjusts throttle and brakes according to the velocity targets published by the waypoint follower (which is informed by the waypoint updater node). If the list of waypoints contains a series of descending velocity targets, the PID velocity controller (in the twist controller component of DBW) will attempt to match the target velocity.
+
+### Operation
 There are three modes in which the controller operates: 
 - site: When at the test site, this mode is launched. This mode can be run simultaneously with a rosbag to test the traffic light classifier. (See below)
 - sitesim: emulates the test site in the simulator at the first traffic light.
