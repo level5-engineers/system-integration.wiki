@@ -76,12 +76,13 @@ https://medium.com/towards-data-science/building-a-real-time-object-recognition-
 https://medium.com/@anthony_sarkis/self-driving-cars-implementing-real-time-traffic-light-detection-and-classification-in-2017-7d9ae8df1c58  
 
 #### Recognizing Traffic Lights With Deep Learning
-https://medium.freecodecamp.org/recognizing-traffic-lights-with-deep-learning-23dae23287cc
+https://medium.freecodecamp.org/recognizing-traffic-lights-with-deep-learning-23dae23287cc<br>
 https://github.com/davidbrai/deep-learning-traffic-lights  
 
 #### Traffic Light Mapping and Detection paper by Google
 https://static.googleusercontent.com/media/research.google.com/ru//pubs/archive/37259.pdf  
 
 #### Additional references
-https://carnd.slack.com/archives/C6NVDVAQ3/p1505631493000037  
-https://www.youtube.com/watch?v=ZPzHfzaCYDQ
+https://carnd.slack.com/archives/C6NVDVAQ3/p1505631493000037  <br>
+https://www.youtube.com/watch?v=ZPzHfzaCYDQ<br>
+https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/III-1/191/2016/isprs-annals-III-1-191-2016.pdf
