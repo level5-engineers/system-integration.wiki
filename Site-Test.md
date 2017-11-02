@@ -15,3 +15,9 @@ The test site waypoints from pr/72 have been successfully transformed to the sim
 Below is an early test run in the simulator. The green triangles are the transformed waypoints, aligned to the track near the first traffic light. The purple dots are the recorded vehicle positions. The red box is the stop line. The vehicle correctly detects a red traffic light and slows down to the stop line. We can see a waypoint alignment issue at the left-most portion of the oval as the vehicle leaves the field and approaches the road. The car overshoots the middle lane and enters lane 0.
 
 ![Waypoints at test site](https://raw.githubusercontent.com/level5-engineers/assets/master/images/TestSiteInSimulator-run01.PNG)
+
+#### First Review
+
+Below is a mapping of the team's first submission at the test site. The green dots are the path which Carla followed. DBW was disabled at the dark red triangle. The code was following the waypoints, but not closely: therefore an alternate method will be employed on the next submission. Here's the video playback captured from the rosbag. Drive-by-wire is engaged at the beginning and was not disengaged until t=0:21s. https://youtu.be/FULa889xIog
+
+![Review 1](https://raw.githubusercontent.com/level5-engineers/assets/master/images/siteWaypoints2.PNG)
