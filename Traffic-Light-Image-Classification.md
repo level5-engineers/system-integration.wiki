@@ -69,5 +69,14 @@ nohup python src/retrain.py \
 nohup tensorboard --logdir model/summaries_udacity > model/tensorboard.log 2>&1 &
 ```
 
+### Site Test Mode
+
+For the test-site mode of the traffic-light detection node, we employ the "SSD: Single Shot MultiBox Detection" framework to locate a bounding box around a traffic light. We found the off-the-shelf pre-trained `ssd_mobilenet_v1_coco` version did not perform well under certain lighting conditions, such as bright sunshine. To mitigate, we applied transfer learning using the Tensorflow Object Detection API to fine-tune the model. The training dataset includes camera images from training, reference, and review rosbags. Also, we measured a 9X improvement in inference performance as a result of the fine-tuning.
+
+The V channel of a high-confidence cropped image is passed to an OpenCV-based simple classifier. The geometric locations where the lights are expected are compared for brightness. The highest mean value in three square regions of interest in the overall rectangle returned by the detector wins.
+
+Initially, the entire camera image is searched for traffic light patterns. Once a traffic light is found, we create a 300x300 cropping around that position. This improves location finding and confidence ranking in subsequent frames. If a pattern is not found, the system reverts to searching the entire image.
+
 ## Source
 1. Udacity Object Detection Lab
+2. https://becominghuman.ai/traffic-light-detection-tensorflow-api-c75fdbadac62
