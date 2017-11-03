@@ -43,3 +43,5 @@ Above, with a value of 100.0, we see better stopping distance, but we're not qui
 ![Braking at percent=1000.0](https://raw.githubusercontent.com/level5-engineers/assets/master/images/braking/Brake-percent1000.0.PNG)
 
 There it is! A percentage of 1000.0 is needed to perform maximum simulator braking in percent mode. Several experiments in the percent mode yielded variance in braking time and distance similar to the torque mode.
+
+#### Additional Data
