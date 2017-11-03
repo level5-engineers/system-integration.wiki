@@ -45,3 +45,7 @@ Above, with a value of 100.0, we see better stopping distance, but we're not qui
 There it is! A percentage of 1000.0 is needed to perform maximum simulator braking in percent mode. Several experiments in the percent mode yielded variance in braking time and distance similar to the torque mode.
 
 #### Additional Data
+
+Density of gasoline<br>
+2.858 kg/gal = 755 kg/m³<br>
+Normal range is from 710–770 kg/m³
