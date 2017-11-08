@@ -1,6 +1,6 @@
 #### Implementation
 
-Waypoint updater publishes a queue of `n` waypoints ahead of the vehicle position, each with a target velocity. For the simulator, `n=100` should be sufficient. For the site (the real-world test track), we'll need `n=20`. We dequeue traversed waypoints and enqueue new points, preserving and reusing those in the middle. When a light-state changes, the entire queue may need updating. The vehicle should stop at the final base waypoint (the default provided by the waypoint loader).
+Waypoint updater publishes a queue of `n` waypoints ahead of the vehicle position, each with a target velocity. For the simulator, `n=100` should be sufficient. For the site (the real-world test track), we'll need `n=20`. We dequeue traversed waypoints and enqueue new points, preserving and reusing those in the middle. When a light-state changes, the entire queue may need updating. The vehicle should stop at the final base waypoint in the simulator (the default provided by the waypoint loader). This is overridden for the test-site, enabling the vehicle to loop around the track repeatedly.
 
 Initialization of queue:
 
