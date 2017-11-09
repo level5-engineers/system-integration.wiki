@@ -21,3 +21,9 @@ Below is an early test run in the simulator. The green triangles are the transfo
 Below is a mapping of the team's first submission at the test site. The green dots are the path which Carla followed. DBW was disabled at the dark red triangle. The code was following the waypoints, but not closely: therefore an alternate method will be employed on the next submission. Here's the video playback captured from the rosbag. Drive-by-wire is engaged at the beginning and was not disengaged until t=0:21s. https://youtu.be/FULa889xIog
 
 ![Review 1](https://raw.githubusercontent.com/level5-engineers/assets/master/images/siteWaypoints2.PNG)
+
+#### Second Review (final)
+
+Below is a mapping of the team's second submission for the test site. The green dots are the path which Carla followed. DBW was enabled at marker 1. The vehicle stopped successfully for the red light at marker 2. DBW was disabled at marker 3. The orange triangle is the stop light position and the orange circle is the specified stop point.
+
+![Review 2](https://raw.githubusercontent.com/level5-engineers/assets/master/images/siteWaypoints3.PNG)
