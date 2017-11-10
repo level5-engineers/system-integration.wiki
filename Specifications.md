@@ -18,8 +18,10 @@ https://carnd.slack.com/archives/C6NVDVAQ3/p1506133415000111
 
 ##### Carla Specifications
 Vehicle: 2016 Lincoln MKZ.<br>
-Sensors: 2 Velodyne VLP-16 LiDARs, 1 Delphi radar, 3 Point Grey Blackfly cameras. <br>
-Additional parts: Xsens IMU, an ECU, a power distribution system.
+Sensors: 2 Velodyne VLP-16 LiDARs, 1 Delphi radar, 3 FLIR (Point Grey) Blackfly cameras, Xsens IMU. <br>
+Additional parts: Engine Control Unit, a power distribution system.
 
 Reference:<br>
-https://medium.com/udacity/were-building-an-open-source-self-driving-car-ac3e973cd163
+https://medium.com/udacity/were-building-an-open-source-self-driving-car-ac3e973cd163<br>
+https://medium.com/udacity/how-the-udacity-self-driving-car-works-575365270a40<br>
+https://github.com/udacity/camera-mount
