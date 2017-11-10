@@ -15,3 +15,11 @@ Due to the low velocity requirement at the test site, it will not be necessary t
 
 Reference:<br>
 https://carnd.slack.com/archives/C6NVDVAQ3/p1506133415000111
+
+##### Carla Specifications
+Vehicle: 2016 Lincoln MKZ.<br>
+Sensors: 2 Velodyne VLP-16 LiDARs, 1 Delphi radar, 3 Point Grey Blackfly cameras. <br>
+Additional parts: Xsens IMU, an ECU, a power distribution system.
+
+Reference:<br>
+https://medium.com/udacity/were-building-an-open-source-self-driving-car-ac3e973cd163
