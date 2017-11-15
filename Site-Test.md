@@ -24,7 +24,7 @@ Below is a mapping of the team's first submission at the test site. The green do
 
 #### Second Review (final)
 
-Below is a mapping of the team's second submission for the test site (which is located [here](https://www.google.com/maps/@37.4348527,-122.1332607,62m/data=!3m1!1e3)). The green dots are the path which Carla followed. The orange triangle is the stop light position and the orange circle is the specified stop point. At marker 1, DBW was enabled. At marker 2, the vehicle stopped successfully for the red light and continued after a change to green. At marker 3, the safety driver disabled DBW using the override on the steering wheel.
+Below is a mapping of the team's second submission for the test site (which is located in Google Maps [here](https://www.google.com/maps/@37.4348527,-122.1332607,62m/data=!3m1!1e3)). The green dots are the path which Carla followed. The orange triangle is the stop light position and the orange circle is the specified stop point. At marker 1, DBW was enabled. At marker 2, the vehicle stopped successfully for the red light and continued after a change to green. At marker 3, the safety driver disabled DBW using the override on the steering wheel.
 
 ![Review 2](https://raw.githubusercontent.com/level5-engineers/assets/master/images/siteWaypoints3.PNG)
 
