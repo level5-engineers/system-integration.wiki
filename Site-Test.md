@@ -28,7 +28,7 @@ Below is a mapping of the team's second submission for the test site (which is l
 
 ![Review 2](https://raw.githubusercontent.com/level5-engineers/assets/master/images/siteWaypoints3.PNG)
 
-Below is a visualization of the lidar point cloud from the team's test run on the autonomous Lincoln.
+Below is a visualization of the lidar point cloud from the team's test run on the autonomous Lincoln.<br>
 <a href="https://vimeo.com/242918172" target="_blank">
 ![Point cloud visualization](https://github.com/level5-engineers/assets/blob/master/images/pcgif.gif?raw=true)
 </a>
